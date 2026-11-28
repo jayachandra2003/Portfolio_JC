@@ -93,7 +93,7 @@ export const PROJECT_SEED_DATA: Project[] = [
     repoUrl: "https://github.com/jayachandra2003/Cloth-Defect-Detection",
     demoUrl: "https://clothdefectdetection.vercel.app/",
     featured: false,
-    order: 4,
+    order: 5,
   },
   {
     id: "bullymail-threat-intelligence",
@@ -126,6 +126,35 @@ export const PROJECT_SEED_DATA: Project[] = [
     order: 3,
   },
   {
+    id: "pennypilot",
+    slug: "pennypilot",
+    title: "PennyPilot",
+    description:
+      "An intelligent, privacy-first personal finance and expense management platform combining deterministic integer accounting, grounded AI intelligence, and multi-format receipt digitization.",
+    tech: [
+      "FastAPI",
+      "Python",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Neon",
+      "PWA",
+      "Tailwind CSS",
+      "Gemini AI",
+    ],
+    features: [
+      "Deterministic integer accounting engine preventing floating-point drift",
+      "Multi-format receipt digitization & OCR parsing powered by Gemini AI",
+      "Grounded conversational financial intelligence with deterministic tool calling",
+      "Serverless Neon PostgreSQL with async SQLAlchemy migrations",
+      "Installable offline-first Progressive Web App (PWA) with service workers",
+    ],
+    repoUrl: "https://github.com/jayachandra2003/PennyPilot",
+    demoUrl: "https://pennypilot-frontend.vercel.app",
+    featured: false,
+    order: 4,
+  },
+  {
     id: "cybersentinel-ai",
     slug: "cybersentinel-ai",
     title: "CyberSentinel-AI",
@@ -153,7 +182,7 @@ export const PROJECT_SEED_DATA: Project[] = [
     repoUrl: "https://github.com/jayachandra2003/CyberSentinel-AI",
     demoUrl: null,
     featured: false,
-    order: 5,
+    order: 6,
   },
   {
     id: "cocanvas",

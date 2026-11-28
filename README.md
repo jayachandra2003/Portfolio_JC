@@ -23,6 +23,7 @@ This portfolio serves as an interactive showcase of my engineering projects, tec
   * **SkyWrite** — Real-time finger-drawn air writing and OCR text extraction using OpenCV, MediaPipe, and Gemini API.
   * **CoCanvas** — Real-time collaborative whiteboard featuring an infinite canvas, WebSocket synchronization, and live cursor tracking.
   * **BullyMail-Threat-Intelligence** — Real-time cyberbullying detection system powered by hybrid ML classifiers, emotion analysis, and browser extension alerts.
+  * **PennyPilot** — Intelligent, privacy-first personal finance platform with deterministic integer accounting, multimodal receipt OCR, and grounded AI insights.
   * **Fabric Marketplace with AI-Based Fabric Defect Detection** — Deep learning-based automated visual inspection for textile defect localization.
   * **CyberSentinel-AI** — Threat intelligence dashboard delivering predictive cyber threat telemetry and analysis.
 * **Technical Skills** — Demonstrates proficiency in Python, Java, JavaScript, TypeScript, Next.js, React, Tailwind CSS, AI/ML, Computer Vision, and Firebase.

@@ -144,6 +144,39 @@ const SPOTLIGHT_CONFIGS: Record<string, ProjectSpotlightConfig> = {
       ],
     },
   },
+  pennypilot: {
+    category: "AI Finance • Full-Stack PWA",
+    subtitle: "Deterministic Accounting & Multimodal AI Finance Platform",
+    metrics: [
+      { label: "Accounting Engine", value: "Integer Math", icon: Shield, colorClass: "text-accent" },
+      { label: "Receipt Parsing", value: "Gemini Vision", icon: Cpu, colorClass: "text-emerald-400" },
+      { label: "Architecture", value: "PWA + FastAPI", icon: Layers, colorClass: "text-foreground" },
+    ],
+    pipeline: {
+      title: "Financial Intelligence Pipeline",
+      status: "LEDGER SYNCED",
+      panels: [
+        {
+          label: "Deterministic Ledger",
+          value: "Floating-Point Drift: 0.00%",
+          valueColorClass: "text-emerald-400",
+          progressBar: { percent: 100, colorClass: "bg-emerald-400" },
+        },
+        {
+          label: "Multimodal Receipt Digitization",
+          value: "OCR_EXTRACTION_SUCCESS",
+          valueColorClass: "text-accent",
+          subtext: "Auto-categorization • Merchant & Tax Extraction • Confidence: 97.4%",
+        },
+        {
+          label: "Grounded AI Financial Advisor",
+          value: "Gemini Function Calling",
+          valueColorClass: "text-accent",
+          subHighlight: { label: "Budget Telemetry:", value: "SURPLUS_OPTIMAL" },
+        },
+      ],
+    },
+  },
   "cybersentinel-ai": {
     category: "Cybersecurity & Compliance",
     subtitle: "Automated Posture & Vulnerability Scanner",

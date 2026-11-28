@@ -25,6 +25,11 @@ const PROJECT_META: Record<
     icon: Mail,
     metrics: ["Multi-Vector Threat SOC", "Linear SVC & TF-IDF", "Fernet AES-128 Encryption"],
   },
+  pennypilot: {
+    category: "AI Finance & Full-Stack",
+    icon: Shield,
+    metrics: ["Integer Accounting Engine", "Gemini Receipt Parsing", "Installable Offline PWA"],
+  },
   "fabric-marketplace": {
     category: "AI Computer Vision & Marketplace",
     icon: ShoppingBag,
